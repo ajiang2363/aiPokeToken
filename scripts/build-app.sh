@@ -3,10 +3,6 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-if ! ls Sources/PokeTokenCore/Sprites/*.png >/dev/null 2>&1; then
-  echo "Note: no sprites found, so the app will show emoji. Run ./scripts/fetch-sprites.py first to download them." >&2
-fi
-
 swift build -c release
 BIN="$(swift build -c release --show-bin-path)"
 APP=build/AIPokeToken.app

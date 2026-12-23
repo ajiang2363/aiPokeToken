@@ -416,10 +416,10 @@ extension FakeOpenCodeDB {
         .companion(Companion(speciesID: id, shiny: false, tokensInForm: 0, heldItem: Item.everstoneID))
     }
 
-    @Test func everstoneIsAShopItem() throws {
+    @Test func everstoneIsAShopItemWithASprite() throws {
         let catalog = try makeCatalog()
         let item = try #require(catalog.item(Item.everstoneID))
-        #expect(item.isHoldable && item.price == 20_000_000)
+        #expect(item.isHoldable && item.price == 20_000_000 && catalog.itemSpriteURL(for: item) != nil)
         #expect(catalog.items.filter(\.isHoldable).count == 1)
     }
 
@@ -677,15 +677,8 @@ extension FakeOpenCodeDB {
     }
 }
 
-/// Sprites are fetched separately (scripts/fetch-sprites.py), so their tests run only once fetched.
-private func spritesAreFetched() -> Bool {
-    guard let catalog = try? makeCatalog(), let first = catalog.species.first else { return false }
-    return catalog.spriteURL(for: first, shiny: false) != nil
-}
-
 @Suite struct SpriteTests {
-    @Test(.enabled(if: spritesAreFetched()))
-    func everySpeciesHasNormalAndShinySprite() throws {
+    @Test func everySpeciesHasNormalAndShinySprite() throws {
         let catalog = try makeCatalog()
         for species in catalog.species {
             #expect(catalog.spriteURL(for: species, shiny: false) != nil, "\(species.id)")

@@ -17,7 +17,7 @@ The menu bar shows your lead Pokémon and today's token count. Clicking it opens
 - macOS 14 (Sonoma) or later, on Apple Silicon or Intel
 - Swift 6 toolchain. The Xcode Command Line Tools are enough; full Xcode is not required.
 - `codesign` (ships with the Command Line Tools) to sign the app locally
-- Python 3 (included with the Command Line Tools) to download the sprites once. Species data is checked in; sprites are not, because the artwork belongs to Nintendo / Game Freak / The Pokémon Company.
+- Python 3, only if you want to regenerate the species data; the generated data and sprites are checked in, so a normal build needs no network
 
 Check your toolchain:
 
@@ -31,24 +31,9 @@ xcode-select -p          # expect a Developer directory; run `xcode-select --ins
 ```bash
 git clone https://github.com/ajiang2363/aiPokeToken.git
 cd aiPokeToken
-./scripts/fetch-sprites.py     # once; downloads sprites from PokéAPI, needs internet
 ./scripts/build-app.sh
 open build/AIPokeToken.app
 ```
-
-Sprites are bundled into the app at build time, so run the fetch step before building. Without them the app still works and shows emoji. The finished app never touches the network; only the fetch step does.
-
-### What the sprite script does
-
-`scripts/fetch-sprites.py` is about 80 lines of Python using only the standard library (no `pip install`), so you can read it in a couple of minutes before running it.
-
-- **Reads:** only `Sources/PokeTokenCore/Resources/species.json` in this repo, for the list of species and item names.
-- **Connects to:** two public hosts, nothing else. `pokeapi.co` (about 160 small lookups, one per species, to find each Pokémon's Pokédex number) and `raw.githubusercontent.com/PokeAPI/sprites` (about 330 PNG downloads, a few hundred KB in total).
-- **Sends:** the URL, which contains a species name or number, and a `User-Agent` of `aipoketoken-fetch-sprites`. No credentials, no cookies, no tokens, and nothing about you, your machine or your usage.
-- **Writes:** only `.png` files into `Sources/PokeTokenCore/Sprites/`. It skips files that are already there, so re-running it is safe and cheap.
-- **Does not touch:** your home directory, Claude Code or OpenCode data, your saved game, or any file outside that one folder. It installs nothing and doesn't run any downloaded code; it only saves image files.
-
-If a sprite can't be found, the script lists it and the app shows an emoji for that Pokémon instead.
 
 `build-app.sh` builds in release mode, assembles `build/AIPokeToken.app`, and signs it ad hoc with the sandbox entitlements in `scripts/AIPokeToken.entitlements`. It finishes by printing the number of network entitlements found in the signed app. That number must be `0`.
 
@@ -115,7 +100,7 @@ swift test -Xswiftc -F$F -Xlinker -F$F -Xlinker -rpath -Xlinker $F \
 - **No network.** The app contains no network code, and the signed app has no network entitlement.
 - **Sandboxed, read-only access** to `~/.claude/projects/` and to the three OpenCode database files (`opencode.db`, `-wal`, `-shm`). Access is granted per file rather than for the folder, because that folder also holds OpenCode's credentials.
 - **Saved state** lives in `~/Library/Containers/local.aipoketoken/Data/Library/Application Support/AIPokeToken/state.json`. It is written after every change and replaced atomically.
-- **Pokémon artwork** is not in this repo. It is Nintendo / Game Freak / The Pokémon Company IP, downloaded to your machine by `scripts/fetch-sprites.py` from PokéAPI's public sprite repository. This project is an unofficial fan project and is not affiliated with them.
+- **Pokémon artwork** is Nintendo / The Pokémon Company IP. Keep this internal.
 
 ## Project layout
 
@@ -128,13 +113,12 @@ Sources/PokeTokenCore/             All logic, no UI
   GameState, GameEngine, Shop      State, token split and evolution, party/box/shop actions
   Species, StateStore              Catalog loader, save file
   Resources/species.json           Generated species, items and prices
-  Sprites/                         Filled by scripts/fetch-sprites.py (not committed)
+  Sprites/                         Generated Pokémon and item sprites
 Sources/PokeTokenBar/              SwiftUI menu bar app
 Tests/PokeTokenCoreTests/          Unit tests
 scripts/
   build-app.sh                     Builds and signs build/AIPokeToken.app
   AIPokeToken.entitlements         Sandbox and read-only file access
-  fetch-sprites.py                 Downloads sprites from PokéAPI (run once before building)
   generate-species.py              Regenerates species.json and sprites from PokeAPI
 ```
 
