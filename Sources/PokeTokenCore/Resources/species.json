@@ -1,0 +1,1468 @@
+{
+ "eggTokens": 3000000,
+ "shinyOdds": 100,
+ "rarityWeights": {
+  "common": 60,
+  "uncommon": 25,
+  "rare": 12,
+  "legendary": 3
+ },
+ "species": [
+  {
+   "id": "bulbasaur",
+   "name": "Bulbasaur",
+   "emoji": "🌱",
+   "rarity": "rare",
+   "evolvesTo": [
+    "ivysaur"
+   ],
+   "tokensToAdvance": 16000000
+  },
+  {
+   "id": "ivysaur",
+   "name": "Ivysaur",
+   "emoji": "🌿",
+   "rarity": "rare",
+   "evolvesTo": [
+    "venusaur"
+   ],
+   "tokensToAdvance": 16000000
+  },
+  {
+   "id": "venusaur",
+   "name": "Venusaur",
+   "emoji": "🌳",
+   "rarity": "rare",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "charmander",
+   "name": "Charmander",
+   "emoji": "🦎",
+   "rarity": "rare",
+   "evolvesTo": [
+    "charmeleon"
+   ],
+   "tokensToAdvance": 16000000
+  },
+  {
+   "id": "charmeleon",
+   "name": "Charmeleon",
+   "emoji": "🔥",
+   "rarity": "rare",
+   "evolvesTo": [
+    "charizard"
+   ],
+   "tokensToAdvance": 20000000
+  },
+  {
+   "id": "charizard",
+   "name": "Charizard",
+   "emoji": "🐉",
+   "rarity": "rare",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "squirtle",
+   "name": "Squirtle",
+   "emoji": "🐢",
+   "rarity": "rare",
+   "evolvesTo": [
+    "wartortle"
+   ],
+   "tokensToAdvance": 16000000
+  },
+  {
+   "id": "wartortle",
+   "name": "Wartortle",
+   "emoji": "💧",
+   "rarity": "rare",
+   "evolvesTo": [
+    "blastoise"
+   ],
+   "tokensToAdvance": 20000000
+  },
+  {
+   "id": "blastoise",
+   "name": "Blastoise",
+   "emoji": "🌊",
+   "rarity": "rare",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "caterpie",
+   "name": "Caterpie",
+   "emoji": "🐛",
+   "rarity": "common",
+   "evolvesTo": [
+    "metapod"
+   ],
+   "tokensToAdvance": 7000000
+  },
+  {
+   "id": "metapod",
+   "name": "Metapod",
+   "emoji": "🪨",
+   "rarity": "common",
+   "evolvesTo": [
+    "butterfree"
+   ],
+   "tokensToAdvance": 3000000
+  },
+  {
+   "id": "butterfree",
+   "name": "Butterfree",
+   "emoji": "🦋",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "weedle",
+   "name": "Weedle",
+   "rarity": "common",
+   "evolvesTo": [
+    "kakuna"
+   ],
+   "tokensToAdvance": 7000000
+  },
+  {
+   "id": "kakuna",
+   "name": "Kakuna",
+   "rarity": "common",
+   "evolvesTo": [
+    "beedrill"
+   ],
+   "tokensToAdvance": 3000000
+  },
+  {
+   "id": "beedrill",
+   "name": "Beedrill",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "pidgey",
+   "name": "Pidgey",
+   "emoji": "🐦",
+   "rarity": "common",
+   "evolvesTo": [
+    "pidgeotto"
+   ],
+   "tokensToAdvance": 18000000
+  },
+  {
+   "id": "pidgeotto",
+   "name": "Pidgeotto",
+   "emoji": "🕊️",
+   "rarity": "common",
+   "evolvesTo": [
+    "pidgeot"
+   ],
+   "tokensToAdvance": 18000000
+  },
+  {
+   "id": "pidgeot",
+   "name": "Pidgeot",
+   "emoji": "🦅",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "rattata",
+   "name": "Rattata",
+   "emoji": "🐀",
+   "rarity": "common",
+   "evolvesTo": [
+    "raticate"
+   ],
+   "tokensToAdvance": 20000000
+  },
+  {
+   "id": "raticate",
+   "name": "Raticate",
+   "emoji": "🐁",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "spearow",
+   "name": "Spearow",
+   "rarity": "common",
+   "evolvesTo": [
+    "fearow"
+   ],
+   "tokensToAdvance": 20000000
+  },
+  {
+   "id": "fearow",
+   "name": "Fearow",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "ekans",
+   "name": "Ekans",
+   "rarity": "common",
+   "evolvesTo": [
+    "arbok"
+   ],
+   "tokensToAdvance": 22000000
+  },
+  {
+   "id": "arbok",
+   "name": "Arbok",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "pikachu",
+   "name": "Pikachu",
+   "emoji": "⚡",
+   "rarity": "common",
+   "evolvesTo": [
+    "raichu"
+   ],
+   "tokensToAdvance": 0,
+   "evolutionItems": {
+    "raichu": "thunder-stone"
+   }
+  },
+  {
+   "id": "raichu",
+   "name": "Raichu",
+   "emoji": "🌩️",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "sandshrew",
+   "name": "Sandshrew",
+   "rarity": "common",
+   "evolvesTo": [
+    "sandslash"
+   ],
+   "tokensToAdvance": 22000000
+  },
+  {
+   "id": "sandslash",
+   "name": "Sandslash",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "nidoran-f",
+   "name": "Nidoran♀",
+   "rarity": "common",
+   "evolvesTo": [
+    "nidorina"
+   ],
+   "tokensToAdvance": 16000000
+  },
+  {
+   "id": "nidorina",
+   "name": "Nidorina",
+   "rarity": "common",
+   "evolvesTo": [
+    "nidoqueen"
+   ],
+   "tokensToAdvance": 0,
+   "evolutionItems": {
+    "nidoqueen": "moon-stone"
+   }
+  },
+  {
+   "id": "nidoqueen",
+   "name": "Nidoqueen",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "nidoran-m",
+   "name": "Nidoran♂",
+   "rarity": "common",
+   "evolvesTo": [
+    "nidorino"
+   ],
+   "tokensToAdvance": 16000000
+  },
+  {
+   "id": "nidorino",
+   "name": "Nidorino",
+   "rarity": "common",
+   "evolvesTo": [
+    "nidoking"
+   ],
+   "tokensToAdvance": 0,
+   "evolutionItems": {
+    "nidoking": "moon-stone"
+   }
+  },
+  {
+   "id": "nidoking",
+   "name": "Nidoking",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "clefairy",
+   "name": "Clefairy",
+   "rarity": "common",
+   "evolvesTo": [
+    "clefable"
+   ],
+   "tokensToAdvance": 0,
+   "evolutionItems": {
+    "clefable": "moon-stone"
+   }
+  },
+  {
+   "id": "clefable",
+   "name": "Clefable",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "vulpix",
+   "name": "Vulpix",
+   "rarity": "common",
+   "evolvesTo": [
+    "ninetales"
+   ],
+   "tokensToAdvance": 0,
+   "evolutionItems": {
+    "ninetales": "fire-stone"
+   }
+  },
+  {
+   "id": "ninetales",
+   "name": "Ninetales",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "jigglypuff",
+   "name": "Jigglypuff",
+   "rarity": "common",
+   "evolvesTo": [
+    "wigglytuff"
+   ],
+   "tokensToAdvance": 0,
+   "evolutionItems": {
+    "wigglytuff": "moon-stone"
+   }
+  },
+  {
+   "id": "wigglytuff",
+   "name": "Wigglytuff",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "zubat",
+   "name": "Zubat",
+   "rarity": "common",
+   "evolvesTo": [
+    "golbat"
+   ],
+   "tokensToAdvance": 22000000
+  },
+  {
+   "id": "golbat",
+   "name": "Golbat",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "oddish",
+   "name": "Oddish",
+   "rarity": "common",
+   "evolvesTo": [
+    "gloom"
+   ],
+   "tokensToAdvance": 21000000
+  },
+  {
+   "id": "gloom",
+   "name": "Gloom",
+   "rarity": "common",
+   "evolvesTo": [
+    "vileplume"
+   ],
+   "tokensToAdvance": 0,
+   "evolutionItems": {
+    "vileplume": "leaf-stone"
+   }
+  },
+  {
+   "id": "vileplume",
+   "name": "Vileplume",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "paras",
+   "name": "Paras",
+   "rarity": "common",
+   "evolvesTo": [
+    "parasect"
+   ],
+   "tokensToAdvance": 24000000
+  },
+  {
+   "id": "parasect",
+   "name": "Parasect",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "venonat",
+   "name": "Venonat",
+   "rarity": "common",
+   "evolvesTo": [
+    "venomoth"
+   ],
+   "tokensToAdvance": 31000000
+  },
+  {
+   "id": "venomoth",
+   "name": "Venomoth",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "diglett",
+   "name": "Diglett",
+   "rarity": "common",
+   "evolvesTo": [
+    "dugtrio"
+   ],
+   "tokensToAdvance": 26000000
+  },
+  {
+   "id": "dugtrio",
+   "name": "Dugtrio",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "meowth",
+   "name": "Meowth",
+   "rarity": "common",
+   "evolvesTo": [
+    "persian"
+   ],
+   "tokensToAdvance": 28000000
+  },
+  {
+   "id": "persian",
+   "name": "Persian",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "psyduck",
+   "name": "Psyduck",
+   "rarity": "common",
+   "evolvesTo": [
+    "golduck"
+   ],
+   "tokensToAdvance": 33000000
+  },
+  {
+   "id": "golduck",
+   "name": "Golduck",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "mankey",
+   "name": "Mankey",
+   "rarity": "common",
+   "evolvesTo": [
+    "primeape"
+   ],
+   "tokensToAdvance": 28000000
+  },
+  {
+   "id": "primeape",
+   "name": "Primeape",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "growlithe",
+   "name": "Growlithe",
+   "rarity": "common",
+   "evolvesTo": [
+    "arcanine"
+   ],
+   "tokensToAdvance": 0,
+   "evolutionItems": {
+    "arcanine": "fire-stone"
+   }
+  },
+  {
+   "id": "arcanine",
+   "name": "Arcanine",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "poliwag",
+   "name": "Poliwag",
+   "rarity": "common",
+   "evolvesTo": [
+    "poliwhirl"
+   ],
+   "tokensToAdvance": 25000000
+  },
+  {
+   "id": "poliwhirl",
+   "name": "Poliwhirl",
+   "rarity": "common",
+   "evolvesTo": [
+    "poliwrath"
+   ],
+   "tokensToAdvance": 0,
+   "evolutionItems": {
+    "poliwrath": "water-stone"
+   }
+  },
+  {
+   "id": "poliwrath",
+   "name": "Poliwrath",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "abra",
+   "name": "Abra",
+   "emoji": "🔮",
+   "rarity": "common",
+   "evolvesTo": [
+    "kadabra"
+   ],
+   "tokensToAdvance": 16000000
+  },
+  {
+   "id": "kadabra",
+   "name": "Kadabra",
+   "emoji": "🥄",
+   "rarity": "common",
+   "evolvesTo": [
+    "alakazam"
+   ],
+   "tokensToAdvance": 0,
+   "evolutionItems": {
+    "alakazam": "trade-cord"
+   }
+  },
+  {
+   "id": "alakazam",
+   "name": "Alakazam",
+   "emoji": "🧙",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "machop",
+   "name": "Machop",
+   "rarity": "common",
+   "evolvesTo": [
+    "machoke"
+   ],
+   "tokensToAdvance": 28000000
+  },
+  {
+   "id": "machoke",
+   "name": "Machoke",
+   "rarity": "common",
+   "evolvesTo": [
+    "machamp"
+   ],
+   "tokensToAdvance": 0,
+   "evolutionItems": {
+    "machamp": "trade-cord"
+   }
+  },
+  {
+   "id": "machamp",
+   "name": "Machamp",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "bellsprout",
+   "name": "Bellsprout",
+   "rarity": "common",
+   "evolvesTo": [
+    "weepinbell"
+   ],
+   "tokensToAdvance": 21000000
+  },
+  {
+   "id": "weepinbell",
+   "name": "Weepinbell",
+   "rarity": "common",
+   "evolvesTo": [
+    "victreebel"
+   ],
+   "tokensToAdvance": 0,
+   "evolutionItems": {
+    "victreebel": "leaf-stone"
+   }
+  },
+  {
+   "id": "victreebel",
+   "name": "Victreebel",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "tentacool",
+   "name": "Tentacool",
+   "rarity": "common",
+   "evolvesTo": [
+    "tentacruel"
+   ],
+   "tokensToAdvance": 30000000
+  },
+  {
+   "id": "tentacruel",
+   "name": "Tentacruel",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "geodude",
+   "name": "Geodude",
+   "emoji": "🪨",
+   "rarity": "common",
+   "evolvesTo": [
+    "graveler"
+   ],
+   "tokensToAdvance": 25000000
+  },
+  {
+   "id": "graveler",
+   "name": "Graveler",
+   "emoji": "⛰️",
+   "rarity": "common",
+   "evolvesTo": [
+    "golem"
+   ],
+   "tokensToAdvance": 0,
+   "evolutionItems": {
+    "golem": "trade-cord"
+   }
+  },
+  {
+   "id": "golem",
+   "name": "Golem",
+   "emoji": "🗿",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "ponyta",
+   "name": "Ponyta",
+   "rarity": "common",
+   "evolvesTo": [
+    "rapidash"
+   ],
+   "tokensToAdvance": 40000000
+  },
+  {
+   "id": "rapidash",
+   "name": "Rapidash",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "slowpoke",
+   "name": "Slowpoke",
+   "rarity": "common",
+   "evolvesTo": [
+    "slowbro"
+   ],
+   "tokensToAdvance": 37000000
+  },
+  {
+   "id": "slowbro",
+   "name": "Slowbro",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "magnemite",
+   "name": "Magnemite",
+   "rarity": "common",
+   "evolvesTo": [
+    "magneton"
+   ],
+   "tokensToAdvance": 30000000
+  },
+  {
+   "id": "magneton",
+   "name": "Magneton",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "farfetchd",
+   "name": "Farfetch’d",
+   "rarity": "rare",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "doduo",
+   "name": "Doduo",
+   "rarity": "common",
+   "evolvesTo": [
+    "dodrio"
+   ],
+   "tokensToAdvance": 31000000
+  },
+  {
+   "id": "dodrio",
+   "name": "Dodrio",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "seel",
+   "name": "Seel",
+   "rarity": "common",
+   "evolvesTo": [
+    "dewgong"
+   ],
+   "tokensToAdvance": 34000000
+  },
+  {
+   "id": "dewgong",
+   "name": "Dewgong",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "grimer",
+   "name": "Grimer",
+   "rarity": "common",
+   "evolvesTo": [
+    "muk"
+   ],
+   "tokensToAdvance": 38000000
+  },
+  {
+   "id": "muk",
+   "name": "Muk",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "shellder",
+   "name": "Shellder",
+   "rarity": "common",
+   "evolvesTo": [
+    "cloyster"
+   ],
+   "tokensToAdvance": 0,
+   "evolutionItems": {
+    "cloyster": "water-stone"
+   }
+  },
+  {
+   "id": "cloyster",
+   "name": "Cloyster",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "gastly",
+   "name": "Gastly",
+   "emoji": "👻",
+   "rarity": "common",
+   "evolvesTo": [
+    "haunter"
+   ],
+   "tokensToAdvance": 25000000
+  },
+  {
+   "id": "haunter",
+   "name": "Haunter",
+   "emoji": "🌫️",
+   "rarity": "common",
+   "evolvesTo": [
+    "gengar"
+   ],
+   "tokensToAdvance": 0,
+   "evolutionItems": {
+    "gengar": "trade-cord"
+   }
+  },
+  {
+   "id": "gengar",
+   "name": "Gengar",
+   "emoji": "😈",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "onix",
+   "name": "Onix",
+   "rarity": "rare",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "drowzee",
+   "name": "Drowzee",
+   "rarity": "common",
+   "evolvesTo": [
+    "hypno"
+   ],
+   "tokensToAdvance": 26000000
+  },
+  {
+   "id": "hypno",
+   "name": "Hypno",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "krabby",
+   "name": "Krabby",
+   "rarity": "common",
+   "evolvesTo": [
+    "kingler"
+   ],
+   "tokensToAdvance": 28000000
+  },
+  {
+   "id": "kingler",
+   "name": "Kingler",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "voltorb",
+   "name": "Voltorb",
+   "rarity": "common",
+   "evolvesTo": [
+    "electrode"
+   ],
+   "tokensToAdvance": 30000000
+  },
+  {
+   "id": "electrode",
+   "name": "Electrode",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "exeggcute",
+   "name": "Exeggcute",
+   "rarity": "uncommon",
+   "evolvesTo": [
+    "exeggutor"
+   ],
+   "tokensToAdvance": 0,
+   "evolutionItems": {
+    "exeggutor": "leaf-stone"
+   }
+  },
+  {
+   "id": "exeggutor",
+   "name": "Exeggutor",
+   "rarity": "uncommon",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "cubone",
+   "name": "Cubone",
+   "rarity": "common",
+   "evolvesTo": [
+    "marowak"
+   ],
+   "tokensToAdvance": 28000000
+  },
+  {
+   "id": "marowak",
+   "name": "Marowak",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "hitmonlee",
+   "name": "Hitmonlee",
+   "rarity": "uncommon",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "hitmonchan",
+   "name": "Hitmonchan",
+   "rarity": "uncommon",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "lickitung",
+   "name": "Lickitung",
+   "rarity": "rare",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "koffing",
+   "name": "Koffing",
+   "rarity": "common",
+   "evolvesTo": [
+    "weezing"
+   ],
+   "tokensToAdvance": 35000000
+  },
+  {
+   "id": "weezing",
+   "name": "Weezing",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "rhyhorn",
+   "name": "Rhyhorn",
+   "rarity": "common",
+   "evolvesTo": [
+    "rhydon"
+   ],
+   "tokensToAdvance": 42000000
+  },
+  {
+   "id": "rhydon",
+   "name": "Rhydon",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "chansey",
+   "name": "Chansey",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "tangela",
+   "name": "Tangela",
+   "rarity": "rare",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "kangaskhan",
+   "name": "Kangaskhan",
+   "rarity": "rare",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "horsea",
+   "name": "Horsea",
+   "rarity": "common",
+   "evolvesTo": [
+    "seadra"
+   ],
+   "tokensToAdvance": 32000000
+  },
+  {
+   "id": "seadra",
+   "name": "Seadra",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "goldeen",
+   "name": "Goldeen",
+   "rarity": "common",
+   "evolvesTo": [
+    "seaking"
+   ],
+   "tokensToAdvance": 33000000
+  },
+  {
+   "id": "seaking",
+   "name": "Seaking",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "staryu",
+   "name": "Staryu",
+   "rarity": "common",
+   "evolvesTo": [
+    "starmie"
+   ],
+   "tokensToAdvance": 0,
+   "evolutionItems": {
+    "starmie": "water-stone"
+   }
+  },
+  {
+   "id": "starmie",
+   "name": "Starmie",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "mr-mime",
+   "name": "Mr. Mime",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "scyther",
+   "name": "Scyther",
+   "rarity": "rare",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "jynx",
+   "name": "Jynx",
+   "rarity": "rare",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "electabuzz",
+   "name": "Electabuzz",
+   "rarity": "rare",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "magmar",
+   "name": "Magmar",
+   "rarity": "rare",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "pinsir",
+   "name": "Pinsir",
+   "rarity": "rare",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "tauros",
+   "name": "Tauros",
+   "rarity": "rare",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "magikarp",
+   "name": "Magikarp",
+   "emoji": "🐟",
+   "rarity": "common",
+   "evolvesTo": [
+    "gyarados"
+   ],
+   "tokensToAdvance": 20000000
+  },
+  {
+   "id": "gyarados",
+   "name": "Gyarados",
+   "emoji": "🐲",
+   "rarity": "common",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "lapras",
+   "name": "Lapras",
+   "rarity": "rare",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "ditto",
+   "name": "Ditto",
+   "rarity": "rare",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "eevee",
+   "name": "Eevee",
+   "emoji": "🦊",
+   "rarity": "rare",
+   "evolvesTo": [
+    "vaporeon",
+    "jolteon",
+    "flareon"
+   ],
+   "tokensToAdvance": 0,
+   "evolutionItems": {
+    "vaporeon": "water-stone",
+    "jolteon": "thunder-stone",
+    "flareon": "fire-stone"
+   }
+  },
+  {
+   "id": "vaporeon",
+   "name": "Vaporeon",
+   "emoji": "🧜",
+   "rarity": "rare",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "jolteon",
+   "name": "Jolteon",
+   "rarity": "rare",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "flareon",
+   "name": "Flareon",
+   "rarity": "rare",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "porygon",
+   "name": "Porygon",
+   "rarity": "rare",
+   "evolvesTo": [
+    "porygon2"
+   ],
+   "tokensToAdvance": 0,
+   "evolutionItems": {
+    "porygon2": "trade-cord"
+   }
+  },
+  {
+   "id": "omanyte",
+   "name": "Omanyte",
+   "rarity": "rare",
+   "evolvesTo": [
+    "omastar"
+   ],
+   "tokensToAdvance": 40000000
+  },
+  {
+   "id": "omastar",
+   "name": "Omastar",
+   "rarity": "rare",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "kabuto",
+   "name": "Kabuto",
+   "rarity": "rare",
+   "evolvesTo": [
+    "kabutops"
+   ],
+   "tokensToAdvance": 40000000
+  },
+  {
+   "id": "kabutops",
+   "name": "Kabutops",
+   "rarity": "rare",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "aerodactyl",
+   "name": "Aerodactyl",
+   "rarity": "rare",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "snorlax",
+   "name": "Snorlax",
+   "emoji": "😴",
+   "rarity": "uncommon",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "articuno",
+   "name": "Articuno",
+   "rarity": "legendary",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "zapdos",
+   "name": "Zapdos",
+   "rarity": "legendary",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "moltres",
+   "name": "Moltres",
+   "rarity": "legendary",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "dratini",
+   "name": "Dratini",
+   "emoji": "🐍",
+   "rarity": "rare",
+   "evolvesTo": [
+    "dragonair"
+   ],
+   "tokensToAdvance": 30000000
+  },
+  {
+   "id": "dragonair",
+   "name": "Dragonair",
+   "emoji": "🌀",
+   "rarity": "rare",
+   "evolvesTo": [
+    "dragonite"
+   ],
+   "tokensToAdvance": 25000000
+  },
+  {
+   "id": "dragonite",
+   "name": "Dragonite",
+   "emoji": "🐉",
+   "rarity": "rare",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "mewtwo",
+   "name": "Mewtwo",
+   "emoji": "🧬",
+   "rarity": "legendary",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "mew",
+   "name": "Mew",
+   "emoji": "✨",
+   "rarity": "legendary",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  },
+  {
+   "id": "pichu",
+   "name": "Pichu",
+   "rarity": "common",
+   "evolvesTo": [
+    "pikachu"
+   ],
+   "tokensToAdvance": 25000000
+  },
+  {
+   "id": "cleffa",
+   "name": "Cleffa",
+   "rarity": "common",
+   "evolvesTo": [
+    "clefairy"
+   ],
+   "tokensToAdvance": 25000000
+  },
+  {
+   "id": "igglybuff",
+   "name": "Igglybuff",
+   "rarity": "common",
+   "evolvesTo": [
+    "jigglypuff"
+   ],
+   "tokensToAdvance": 25000000
+  },
+  {
+   "id": "porygon2",
+   "name": "Porygon2",
+   "rarity": "rare",
+   "evolvesTo": [
+    "porygon-z"
+   ],
+   "tokensToAdvance": 0,
+   "evolutionItems": {
+    "porygon-z": "trade-cord"
+   }
+  },
+  {
+   "id": "tyrogue",
+   "name": "Tyrogue",
+   "rarity": "uncommon",
+   "evolvesTo": [
+    "hitmonlee",
+    "hitmonchan"
+   ],
+   "tokensToAdvance": 20000000
+  },
+  {
+   "id": "smoochum",
+   "name": "Smoochum",
+   "rarity": "rare",
+   "evolvesTo": [
+    "jynx"
+   ],
+   "tokensToAdvance": 30000000
+  },
+  {
+   "id": "elekid",
+   "name": "Elekid",
+   "rarity": "rare",
+   "evolvesTo": [
+    "electabuzz"
+   ],
+   "tokensToAdvance": 30000000
+  },
+  {
+   "id": "magby",
+   "name": "Magby",
+   "rarity": "rare",
+   "evolvesTo": [
+    "magmar"
+   ],
+   "tokensToAdvance": 30000000
+  },
+  {
+   "id": "mime-jr",
+   "name": "Mime Jr.",
+   "rarity": "common",
+   "evolvesTo": [
+    "mr-mime"
+   ],
+   "tokensToAdvance": 25000000
+  },
+  {
+   "id": "happiny",
+   "name": "Happiny",
+   "rarity": "common",
+   "evolvesTo": [
+    "chansey"
+   ],
+   "tokensToAdvance": 0,
+   "evolutionItems": {
+    "chansey": "oval-stone"
+   }
+  },
+  {
+   "id": "munchlax",
+   "name": "Munchlax",
+   "rarity": "uncommon",
+   "evolvesTo": [
+    "snorlax"
+   ],
+   "tokensToAdvance": 25000000
+  },
+  {
+   "id": "porygon-z",
+   "name": "Porygon-Z",
+   "rarity": "rare",
+   "evolvesTo": [],
+   "tokensToAdvance": 0
+  }
+ ],
+ "items": [
+  {
+   "id": "everstone",
+   "name": "Everstone",
+   "price": 20000000
+  },
+  {
+   "id": "fire-stone",
+   "name": "Fire Stone",
+   "price": 20000000
+  },
+  {
+   "id": "leaf-stone",
+   "name": "Leaf Stone",
+   "price": 20000000
+  },
+  {
+   "id": "moon-stone",
+   "name": "Moon Stone",
+   "price": 20000000
+  },
+  {
+   "id": "oval-stone",
+   "name": "Oval Stone",
+   "price": 20000000
+  },
+  {
+   "id": "thunder-stone",
+   "name": "Thunder Stone",
+   "price": 20000000
+  },
+  {
+   "id": "water-stone",
+   "name": "Water Stone",
+   "price": 20000000
+  },
+  {
+   "id": "trade-cord",
+   "name": "Trade Cord",
+   "emoji": "🔗",
+   "price": 20000000
+  }
+ ],
+ "eggPrice": 10000000,
+ "repeatWeightPercent": 10
+}

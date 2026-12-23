@@ -1,0 +1,5 @@
+.build/
+build/
+.swiftpm/
+*.profraw
+Sources/PokeTokenCore/Sprites/*.png
